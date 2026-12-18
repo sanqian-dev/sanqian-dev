@@ -6,15 +6,15 @@
   "original_public_repos": 28,
   "total_stars": 1083,
   "total_forks": 221,
-  "contributions_1y": 490,
-  "commits_1y": 404,
+  "contributions_1y": 492,
+  "commits_1y": 406,
   "prs_1y": 18,
   "issues_1y": 14,
   "top_langs": [
     {
       "name": "JavaScript",
       "bytes": 4889277,
-      "pct": 83.2,
+      "pct": 83.0,
       "color": "#f1e05a"
     },
     {
@@ -25,8 +25,8 @@
     },
     {
       "name": "Python",
-      "bytes": 237734,
-      "pct": 4.0,
+      "bytes": 252453,
+      "pct": 4.3,
       "color": "#3572A5"
     },
     {
@@ -44,7 +44,7 @@
     {
       "name": "CSS",
       "bytes": 103100,
-      "pct": 1.8,
+      "pct": 1.7,
       "color": "#663399"
     }
   ]
