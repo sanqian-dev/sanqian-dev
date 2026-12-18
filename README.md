@@ -10,6 +10,12 @@
   <a href="https://github.com/sanqian-dev?tab=repositories"><img src="https://img.shields.io/badge/GitHub-@sanqian--dev-0284c7?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+  <img alt="GitHub Metrics &amp; Language Distribution for sanqian-dev" src="./assets/stats-dark.svg" width="100%" />
+</picture>
+
 ### Featured Engineering
 
 | Project | What It Solves | Stack |

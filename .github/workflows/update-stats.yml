@@ -1,0 +1,39 @@
+name: Update GitHub Profile Stats
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate dark & light stats SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: sanqian-dev
+        run: python scripts/generate_stats.py
+
+      - name: Commit and push if stats changed
+        run: |
+          if git diff --quiet assets/stats-dark.svg assets/stats-light.svg assets/stats-data.json; then
+            echo "No stats changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-dark.svg assets/stats-light.svg assets/stats-data.json
+          git commit -m "chore(stats): refresh GitHub metrics SVG"
+          git push

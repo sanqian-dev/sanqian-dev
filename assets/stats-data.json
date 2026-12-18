@@ -1,0 +1,51 @@
+{
+  "login": "sanqian-dev",
+  "updated_at": "2026-12-18",
+  "followers": 9,
+  "public_repos": 56,
+  "original_public_repos": 28,
+  "total_stars": 1083,
+  "total_forks": 221,
+  "contributions_1y": 490,
+  "commits_1y": 404,
+  "prs_1y": 18,
+  "issues_1y": 14,
+  "top_langs": [
+    {
+      "name": "JavaScript",
+      "bytes": 4889277,
+      "pct": 83.2,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 347986,
+      "pct": 5.9,
+      "color": "#3178c6"
+    },
+    {
+      "name": "Python",
+      "bytes": 237734,
+      "pct": 4.0,
+      "color": "#3572A5"
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 169915,
+      "pct": 2.9,
+      "color": "#012456"
+    },
+    {
+      "name": "HTML",
+      "bytes": 123414,
+      "pct": 2.1,
+      "color": "#e34c26"
+    },
+    {
+      "name": "CSS",
+      "bytes": 103100,
+      "pct": 1.8,
+      "color": "#663399"
+    }
+  ]
+}
