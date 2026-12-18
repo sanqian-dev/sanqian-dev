@@ -21,9 +21,9 @@
 | Project | What It Solves | Stack |
 | :--- | :--- | :--- |
 | **[dsh-codex-workflow](https://github.com/sanqian-dev/dsh-codex-workflow)** | Standalone Agent Skill pairing Codex read-only planning & independent review with host-agent execution. Listed in [`awesome-dsh-plugin`](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin). | `TypeScript` |
-| **[agent-mailbox-bridge](https://github.com/sanqian-dev/agent-mailbox-bridge)** | Local SQLite MCP mailbox bridge & sidebar panel connecting Claude (Cage), Codex (Orca), and Antigravity with code-enforced anti-loop, cooldown, and human-in-the-loop release guardrails. | `Python / MCP` |
+| **[agent-mailbox-bridge](https://github.com/sanqian-dev/agent-mailbox-bridge)** | Local SQLite MCP mailbox bridge & sidebar panel connecting Claude (Cage), Codex (Orca), and Antigravity with code-enforced anti-loop, cooldown, and human-in-the-loop release guardrails. | `Python/MCP` |
 | **[windows-ai-proxy-guard](https://github.com/sanqian-dev/windows-ai-proxy-guard)** | Fail-closed Windows firewall lock, MSIX/Store auto-sync, and privacy-scrubbed leak-audit Agent Skill for Claude Desktop & CLI clients. | `PowerShell` |
-| **[wifedd-lab](https://github.com/sanqian-dev/wifedd-lab)** | Personal technical knowledge base & curated developer index deployed on GitHub Pages with a Cloudflare D1 backend ([wifedd.hidns.cc](https://wifedd.hidns.cc/)). | `JS / D1` |
+| **[wifedd-lab](https://github.com/sanqian-dev/wifedd-lab)** | Personal technical knowledge base & curated developer index deployed on GitHub Pages with a Cloudflare D1 backend ([wifedd.hidns.cc](https://wifedd.hidns.cc/)). | `JS/D1` |
 
 ### Open Source Contributions
 
