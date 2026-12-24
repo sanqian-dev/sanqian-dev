@@ -13,7 +13,7 @@
   <g>
     <rect x="0.5" y="0.5" width="587" height="235" rx="14" fill="url(#card-bg-light)" stroke="#E2E8F0" stroke-width="1"/>
     <text x="28" y="36" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.2">GITHUB METRICS</text>
-    <text x="560" y="36" text-anchor="end" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">UPDATED 2026-12-23</text>
+    <text x="560" y="36" text-anchor="end" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">UPDATED 2026-12-24</text>
 
     <!-- Top Row: Stars & Forks -->
     <g transform="translate(28, 54)">
@@ -21,7 +21,7 @@
       <rect x="0" y="0" width="258" height="82" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
       <path d="M26 21.5L28.5 26.6L34.1 27.4L30 31.3L31 36.9L26 34.2L21 36.9L22 31.3L17.9 27.4L23.5 26.6L26 21.5Z" fill="#D97706"/>
       <text x="44" y="33" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">Total Stars</text>
-      <text x="20" y="68" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5">1,086</text>
+      <text x="20" y="68" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5">1,085</text>
 
       <!-- Total Forks -->
       <rect x="274" y="0" width="258" height="82" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
